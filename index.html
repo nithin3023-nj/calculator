@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <link rel="icon" href="pngtree-vector-calculator-icon-png-image_319747.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="div1">
+    <table>
+      <tr>
+        <td colspan="4">
+          <input type="text" id="head" value="0" readonly>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="4"><button onclick="clearDisplay()">C</button></td>
+      </tr>
+      <tr>
+        <td><button onclick="p1('1')">1</button></td>
+        <td><button onclick="p1('2')">2</button></td>
+        <td><button onclick="p1('3')">3</button></td>
+        <td><button onclick="p1('/')">/</button></td>
+      </tr>
+      <tr>
+        <td><button onclick="p1('4')">4</button></td>
+        <td><button onclick="p1('5')">5</button></td>
+        <td><button onclick="p1('6')">6</button></td>
+        <td><button onclick="p1('*')">*</button></td>
+      </tr>
+      <tr>
+        <td><button onclick="p1('7')">7</button></td>
+        <td><button onclick="p1('8')">8</button></td>
+        <td><button onclick="p1('9')">9</button></td>
+        <td><button onclick="p1('-')">-</button></td>
+      </tr>
+      <tr>
+        <td><button onclick="p1('0')">0</button></td>
+        <td><button onclick="p1('.')">.</button></td>
+        <td><button onclick="calculate()">=</button></td>
+        <td><button onclick="p1('+')">+</button></td>
+      </tr>
+    </table>
+  </div>
+  
+<script src="https://cdn.jsdelivr.net/npm/mathjs@11.8.0/lib/browser/math.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
